@@ -9,82 +9,37 @@ Reading about a pattern and implementing it are different skills. This repo is m
 ## Patterns covered
 
 ### Creational
-
-Pattern
-What it solves
-
-Singleton
-Ensuring a single shared instance (`DatabaseContext`)
-
-Factory Method
-Delegating object creation to subclasses (`DocumentFactory` producing `PDF`/`Excel`)
-
-Abstract Factory
-Creating families of related objects (light/dark themed UI components)
-
-Builder
-Constructing complex objects (`Product`) step by step
-
-Prototype
-Cloning existing objects instead of rebuilding them (`Car`, `Brand`)
+| Pattern | What it solves |
+|---|---|
+| Singleton | Ensuring a single shared instance (`DatabaseContext`) |
+| Factory Method | Delegating object creation to subclasses (`DocumentFactory` producing `PDF`/`Excel`) |
+| Abstract Factory | Creating families of related objects (light/dark themed UI components) |
+| Builder | Constructing complex objects (`Product`) step by step |
+| Prototype | Cloning existing objects instead of rebuilding them (`Car`, `Brand`) |
 
 ### Structural
-
-Pattern
-What it solves
-
-Adapter
-Making incompatible interfaces work together (`RedisAdapter` wrapping `RedisCaching`)
-
-Bridge
-Decoupling an abstraction from its implementation (`Message` types × `Sender` channels)
-
-Composite
-Treating individual objects and groups uniformly (`Employee` hierarchies)
-
-Decorator
-Adding behavior without subclassing (`PremiumUserDecorator`)
-
-Facade
-Providing a simple entry point over a complex subsystem (`OrderFacade` coordinating customer/payment/product services)
-
-Flyweight
-Sharing common state across many objects (`ShapeFactory`)
-
-Proxy
-Controlling access to another object (`ExampleServiceProxy`)
+| Pattern | What it solves |
+|---|---|
+| Adapter | Making incompatible interfaces work together (`RedisAdapter` wrapping `RedisCaching`) |
+| Bridge | Decoupling an abstraction from its implementation (`Message` types × `Sender` channels) |
+| Composite | Treating individual objects and groups uniformly (`Employee` hierarchies) |
+| Decorator | Adding behavior without subclassing (`PremiumUserDecorator`) |
+| Facade | Providing a simple entry point over a complex subsystem (`OrderFacade` coordinating customer/payment/product services) |
+| Flyweight | Sharing common state across many objects (`ShapeFactory`) |
+| Proxy | Controlling access to another object (`ExampleServiceProxy`) |
 
 ### Behavioral
-
-Pattern
-What it solves
-
-Chain of Responsibility
-Passing a request along a chain of handlers (two examples: a logging chain and an order-processing chain)
-
-Command
-Encapsulating a request as an object (`CreateOrderCommand`, `UpdateOrderCommand`)
-
-Mediator
-Centralizing communication between objects (`ChatMediator`)
-
-Observer
-Notifying dependents of state changes (binary/octal/hex observers reacting to one subject)
-
-State
-Changing behavior based on internal state (`NewOrderState` → `ShippedState` → `DeliveredState`)
-
-Strategy
-Swapping algorithms at runtime (`PayWithCreditCard` vs `PayWithPayPal`)
-
-Template Method
-Defining a skeleton algorithm with overridable steps (digital vs physical product processing)
-
-Null Object
-Avoiding null checks with a no-op implementation (`StubLogger`)
-
-Dependency Injection
-Decoupling a class from its dependencies' construction (constructor-based DI example, outside a framework)
+| Pattern | What it solves |
+|---|---|
+| Chain of Responsibility | Passing a request along a chain of handlers (two examples: a logging chain and an order-processing chain) |
+| Command | Encapsulating a request as an object (`CreateOrderCommand`, `UpdateOrderCommand`) |
+| Mediator | Centralizing communication between objects (`ChatMediator`) |
+| Observer | Notifying dependents of state changes (binary/octal/hex observers reacting to one subject) |
+| State | Changing behavior based on internal state (`NewOrderState` → `ShippedState` → `DeliveredState`) |
+| Strategy | Swapping algorithms at runtime (`PayWithCreditCard` vs `PayWithPayPal`) |
+| Template Method | Defining a skeleton algorithm with overridable steps (digital vs physical product processing) |
+| Null Object | Avoiding null checks with a no-op implementation (`StubLogger`) |
+| Dependency Injection | Decoupling a class from its dependencies' construction (constructor-based DI example, outside a framework) |
 
 Each package under `src/main/java` is self-contained and runnable via its own `Main.java`.
 
@@ -95,19 +50,21 @@ A small separate Spring Boot app showing the Factory pattern combined with Sprin
 ## Running
 
 Each pattern's `Main.java` can be run directly from your IDE, e.g.:
-
 ```
-# From src/main/java
+
+## From src/main/java
+
 java behavioral/strategy/Main.java
-```
 
+```
 For the Spring Boot demo module:
-
 ```
+
 cd demo
-mvn spring-boot:run
-```
 
+mvn spring-boot:run
+
+```
 ## Tech
 
 - Java
